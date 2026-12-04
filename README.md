@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/sushant-09/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sushant-09/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0045-jump-game-ii](https://github.com/sushant-09/LeetCode/tree/master/0045-jump-game-ii) |
+| [0048-rotate-image](https://github.com/sushant-09/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/sushant-09/LeetCode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/sushant-09/LeetCode/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/sushant-09/LeetCode/tree/master/0075-sort-colors) |
@@ -91,6 +92,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sushant-09/LeetCode/tree/master/0048-rotate-image) |
 | [0130-surrounded-regions](https://github.com/sushant-09/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sushant-09/LeetCode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/sushant-09/LeetCode/tree/master/0542-01-matrix) |
@@ -319,6 +321,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sushant-09/LeetCode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/sushant-09/LeetCode/tree/master/0189-rotate-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sushant-09/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Greedy
