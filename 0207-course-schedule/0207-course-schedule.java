@@ -1,12 +1,13 @@
 class Solution {
     public boolean canFinish(int n, int[][] prerequisites) {
         List<List<Integer>> adj = new ArrayList<>();
-        int [] indegree = new int[n];
-        for(int i=0; i<n; i++)
+        for(int i=0; i<n; i++){
             adj.add(new ArrayList<>());
-        for(int[] i:prerequisites){
-            adj.get(i[1]).add(i[0]);
-            indegree[i[0]]++;
+        }
+        int[] indegree = new int[n];
+        for(int[] edge:prerequisites){
+            adj.get(edge[1]).add(edge[0]);
+            indegree[edge[0]]++;
         }
         Queue<Integer> q = new ArrayDeque<>();
         for(int i=0; i<n; i++){
@@ -14,19 +15,18 @@ class Solution {
                 q.offer(i);
             }
         }
+        List<Integer> res = new ArrayList<>();
         while(!q.isEmpty()){
-            int current = q.poll();
-            for(int i:adj.get(current)){
+            int course = q.poll();
+            res.add(course);
+            for(int i:adj.get(course)){
                 indegree[i]--;
                 if(indegree[i]==0){
                     q.offer(i);
                 }
             }
         }
-        for(int i=0; i<n; i++){
-            if(indegree[i]>0)
-                return false;
-        }
-        return true;
+        if(res.size()==n) return true;
+        return false;
     }
 }
