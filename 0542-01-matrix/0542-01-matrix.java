@@ -1,10 +1,11 @@
 class Solution {
-    public int[][] updateMatrix(int[][] mat) {
+    public int[][] updateMatrix(int[][] grid) {
         Queue<int[]> q = new ArrayDeque<>();
-        int m=mat.length, n=mat[0].length;
+        int m=grid.length, n=grid[0].length;
+        int[][] mat = new int[m][n];
         for(int i=0; i<m; i++){
             for(int j=0; j<n; j++){
-                if(mat[i][j]==0){
+                if(grid[i][j]==0){
                     q.offer(new int[]{i,j});
                 }
                 else{
