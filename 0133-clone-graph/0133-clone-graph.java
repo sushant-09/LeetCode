@@ -21,21 +21,22 @@ class Node {
 class Solution {
     public Node cloneGraph(Node node) {
         if(node == null) return null;
+        Map<Node,Node> clone = new HashMap<>();
+        Node _node = new Node(node.val);
+        clone.put(node,_node);
         Queue<Node> q = new ArrayDeque<>();
-        HashMap<Node,Node> copiedMap = new HashMap<>();
         q.offer(node);
-        copiedMap.put(node,new Node(node.val));
-        while (!q.isEmpty()){
-            Node current = q.poll();
-            for(Node neighbor:current.neighbors){
-                if(!copiedMap.containsKey(neighbor)){
-                    Node copied = new Node(neighbor.val);
-                    copiedMap.put(neighbor,copied);
-                    q.offer(neighbor);
+        while(!q.isEmpty()){
+            Node curr = q.poll();
+            for(Node i:curr.neighbors){
+                if(!clone.containsKey(i)){
+                    Node _i = new Node(i.val);
+                    clone.put(i,_i);
+                    q.offer(i);
                 }
-                copiedMap.get(current).neighbors.add(copiedMap.get(neighbor));
+                clone.get(curr).neighbors.add(clone.get(i));
             }
         }
-        return copiedMap.get(node);
+        return clone.get(node);
     }
 }
