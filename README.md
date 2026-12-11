@@ -32,6 +32,7 @@
 | [0542-01-matrix](https://github.com/sushant-09/LeetCode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/sushant-09/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sushant-09/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/sushant-09/LeetCode/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sushant-09/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -92,6 +93,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/sushant-09/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
 | [0743-network-delay-time](https://github.com/sushant-09/LeetCode/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/sushant-09/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/sushant-09/LeetCode/tree/master/0994-rotting-oranges) |
@@ -108,6 +110,7 @@
 | [0200-number-of-islands](https://github.com/sushant-09/LeetCode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/sushant-09/LeetCode/tree/master/0542-01-matrix) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/sushant-09/LeetCode/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sushant-09/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
@@ -136,6 +139,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/sushant-09/LeetCode/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
 | [0743-network-delay-time](https://github.com/sushant-09/LeetCode/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/sushant-09/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
@@ -148,6 +152,7 @@
 | [0130-surrounded-regions](https://github.com/sushant-09/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sushant-09/LeetCode/tree/master/0200-number-of-islands) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
@@ -306,6 +311,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sushant-09/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sushant-09/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sushant-09/LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/sushant-09/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -393,6 +399,7 @@
 | [0347-top-k-frequent-elements](https://github.com/sushant-09/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/sushant-09/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0743-network-delay-time](https://github.com/sushant-09/LeetCode/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/sushant-09/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -413,6 +420,11 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/sushant-09/LeetCode/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
