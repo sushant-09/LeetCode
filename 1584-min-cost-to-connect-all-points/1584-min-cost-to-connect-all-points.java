@@ -20,7 +20,7 @@ class Solution {
             visited[point]=true;
             cost += wt;
             for(int i=0; i<m; i++){
-                if(i==point) continue;
+                if(visited[i]) continue;
                 pq.offer(new int[]{adj[point][i],i});
             }
         }
