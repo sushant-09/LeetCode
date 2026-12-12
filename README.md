@@ -159,6 +159,7 @@
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
+| [1135-connecting-cities-with-minimum-cost](https://github.com/sushant-09/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1584-min-cost-to-connect-all-points](https://github.com/sushant-09/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/sushant-09/LeetCode/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -191,6 +192,7 @@
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sushant-09/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sushant-09/LeetCode/tree/master/0802-find-eventual-safe-states) |
+| [1135-connecting-cities-with-minimum-cost](https://github.com/sushant-09/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1136-parallel-courses](https://github.com/sushant-09/LeetCode/tree/master/1136-parallel-courses) |
 | [1584-min-cost-to-connect-all-points](https://github.com/sushant-09/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/sushant-09/LeetCode/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -409,6 +411,7 @@
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sushant-09/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
+| [1135-connecting-cities-with-minimum-cost](https://github.com/sushant-09/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/sushant-09/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Bucket Sort
@@ -439,6 +442,7 @@
 ## Minimum Spanning Tree
 |  |
 | ------- |
+| [1135-connecting-cities-with-minimum-cost](https://github.com/sushant-09/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1584-min-cost-to-connect-all-points](https://github.com/sushant-09/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Prim's Algorithm
 |  |
