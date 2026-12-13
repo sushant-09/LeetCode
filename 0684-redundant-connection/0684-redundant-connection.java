@@ -32,7 +32,6 @@ class Solution {
         }
     }
     public int[] findRedundantConnection(int[][] edges) {
-        int n=edges.length;
         DSU dsu = new DSU(edges.length+1);
         for(int[] edge:edges){
             int u=edge[0], v=edge[1];
