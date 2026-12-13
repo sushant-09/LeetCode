@@ -103,6 +103,7 @@
 | [0994-rotting-oranges](https://github.com/sushant-09/LeetCode/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sushant-09/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/sushant-09/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/sushant-09/LeetCode/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/sushant-09/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -149,6 +150,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/sushant-09/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sushant-09/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/sushant-09/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/sushant-09/LeetCode/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Union-Find
@@ -163,6 +165,7 @@
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/sushant-09/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/sushant-09/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1584-min-cost-to-connect-all-points](https://github.com/sushant-09/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/sushant-09/LeetCode/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -198,6 +201,7 @@
 | [0802-find-eventual-safe-states](https://github.com/sushant-09/LeetCode/tree/master/0802-find-eventual-safe-states) |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/sushant-09/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1136-parallel-courses](https://github.com/sushant-09/LeetCode/tree/master/1136-parallel-courses) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/sushant-09/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1584-min-cost-to-connect-all-points](https://github.com/sushant-09/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/sushant-09/LeetCode/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Topological Sort
