@@ -33,6 +33,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/sushant-09/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
+| [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sushant-09/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/sushant-09/LeetCode/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sushant-09/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -64,6 +65,7 @@
 | [0525-contiguous-array](https://github.com/sushant-09/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sushant-09/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
+| [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/sushant-09/LeetCode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sushant-09/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Dynamic Programming
@@ -102,6 +104,7 @@
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sushant-09/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sushant-09/LeetCode/tree/master/0802-find-eventual-safe-states) |
+| [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0994-rotting-oranges](https://github.com/sushant-09/LeetCode/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sushant-09/LeetCode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
@@ -151,6 +154,7 @@
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sushant-09/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sushant-09/LeetCode/tree/master/0802-find-eventual-safe-states) |
+| [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/sushant-09/LeetCode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/sushant-09/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -166,6 +170,7 @@
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/sushant-09/LeetCode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1101-the-earliest-moment-when-everyone-become-friends](https://github.com/sushant-09/LeetCode/tree/master/1101-the-earliest-moment-when-everyone-become-friends) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
@@ -205,6 +210,7 @@
 | [0785-is-graph-bipartite](https://github.com/sushant-09/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sushant-09/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sushant-09/LeetCode/tree/master/0802-find-eventual-safe-states) |
+| [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/sushant-09/LeetCode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/sushant-09/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1136-parallel-courses](https://github.com/sushant-09/LeetCode/tree/master/1136-parallel-courses) |
