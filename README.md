@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/sushant-09/LeetCode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/sushant-09/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sushant-09/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/sushant-09/LeetCode/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/sushant-09/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/sushant-09/LeetCode/tree/master/0049-group-anagrams) |
@@ -77,6 +78,7 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/sushant-09/LeetCode/tree/master/0010-regular-expression-matching) |
+| [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/sushant-09/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/sushant-09/LeetCode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sushant-09/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -277,6 +279,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sushant-09/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/sushant-09/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sushant-09/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/sushant-09/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -339,6 +342,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sushant-09/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0173-binary-search-tree-iterator](https://github.com/sushant-09/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 ## Binary Search Tree
@@ -487,4 +491,8 @@
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/sushant-09/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
