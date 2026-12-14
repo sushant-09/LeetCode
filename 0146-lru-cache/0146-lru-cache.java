@@ -1,28 +1,17 @@
 class LRUCache {
     
     class DLL{
-        int key;
-        int val;
-        DLL next;
-        DLL prev;
-        DLL(){
-            val=0;
-            this.key=-1;
-            this.val=-1;
-            this.next=null;
-            this.prev=null;
-        }
-        DLL(int key, int val, DLL next, DLL prev){
+        int key, val;
+        DLL next, prev;
+        DLL(int key, int val){
             this.key=key;
             this.val=val;
-            this.next=next;
-            this.prev=prev;
         }
     }
 
-    private int capacity;
-    private Map<Integer,DLL> map;
-    private DLL head, tail;
+    private final int capacity;
+    private final Map<Integer,DLL> map;
+    private final DLL head, tail;
     
     private DLL extractListNode(int key){
         if(map.containsKey(key)){
@@ -38,8 +27,8 @@ class LRUCache {
     public LRUCache(int capacity) {
         this.capacity=capacity;
         this.map = new HashMap<>();
-        this.head = new DLL();
-        this.tail = new DLL();
+        this.head = new DLL(-1,-1);
+        this.tail = new DLL(-1,-1);
         this.head.next=this.tail;
         this.tail.prev=this.head;
     }
@@ -72,7 +61,7 @@ class LRUCache {
                 DLL node = extractListNode(tail.prev.key);
                 map.remove(node.key);
             }
-            DLL node = new DLL();
+            DLL node = new DLL(-1,-1);
             node.val = value;
             node.key = key;
             addFront(node);
