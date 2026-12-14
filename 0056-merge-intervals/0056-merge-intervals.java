@@ -14,10 +14,6 @@ class Solution {
             }
         }
         res.add(prev);
-        int[][] answer= new int[res.size()][2];
-        for(int i=0; i<res.size(); i++){
-            answer[i]=res.get(i);
-        }
-        return answer;
+        return res.toArray(new int[res.size()][]);
     }
 }
