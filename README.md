@@ -11,6 +11,7 @@
 | [0048-rotate-image](https://github.com/sushant-09/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/sushant-09/LeetCode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/sushant-09/LeetCode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/sushant-09/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/sushant-09/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sushant-09/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/sushant-09/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -190,6 +191,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/sushant-09/LeetCode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/sushant-09/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/sushant-09/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sushant-09/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sushant-09/LeetCode/tree/master/0169-majority-element) |
@@ -406,6 +408,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/sushant-09/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/sushant-09/LeetCode/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
