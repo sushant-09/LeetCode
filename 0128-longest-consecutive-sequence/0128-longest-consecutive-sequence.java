@@ -5,13 +5,15 @@ class Solution {
             set.add(i);
         }
         int count=1, res=0;
-        for(int i:set){
-            if(set.contains(i-1)){
+        for(int i=0; i<nums.length; i++){
+            if(set.contains(nums[i]-1)){
                 continue;
             }
-            while(set.contains(i+1)){
-                i++;
+            int n=nums[i];
+            while(set.contains(n+1)){
+                set.remove(n);
                 count++;
+                n++;
             }
             res=Math.max(res,count);
             count=1;
