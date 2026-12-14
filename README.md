@@ -64,6 +64,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/sushant-09/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/sushant-09/LeetCode/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/sushant-09/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/sushant-09/LeetCode/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/sushant-09/LeetCode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/sushant-09/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/sushant-09/LeetCode/tree/master/0217-contains-duplicate) |
@@ -352,6 +353,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/sushant-09/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sushant-09/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0141-linked-list-cycle](https://github.com/sushant-09/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/sushant-09/LeetCode/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/sushant-09/LeetCode/tree/master/0206-reverse-linked-list) |
 ## Stack
 |  |
@@ -388,6 +390,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/sushant-09/LeetCode/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/sushant-09/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sushant-09/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Iterator
@@ -533,4 +536,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/sushant-09/LeetCode/tree/master/0141-linked-list-cycle) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/sushant-09/LeetCode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
