@@ -1,22 +1,22 @@
 class LRUCache {
     
-    class DLL{
+    class Node{
         int key, val;
-        DLL next, prev;
-        DLL(int key, int val){
+        Node next, prev;
+        Node(int key, int val){
             this.key=key;
             this.val=val;
         }
     }
 
     private final int capacity;
-    private final Map<Integer,DLL> map;
-    private final DLL head, tail;
+    private final Map<Integer,Node> map;
+    private final Node head, tail;
     
-    private DLL extractListNode(int key){
+    private Node extractListNode(int key){
         if(map.containsKey(key)){
-            DLL node = map.get(key);
-            DLL right = node.next, left=node.prev;
+            Node node = map.get(key);
+            Node right = node.next, left=node.prev;
             if(right != null) right.prev=left;
             if(left != null) left.next=right;
             return node;
@@ -27,14 +27,14 @@ class LRUCache {
     public LRUCache(int capacity) {
         this.capacity=capacity;
         this.map = new HashMap<>();
-        this.head = new DLL(-1,-1);
-        this.tail = new DLL(-1,-1);
+        this.head = new Node(-1,-1);
+        this.tail = new Node(-1,-1);
         this.head.next=this.tail;
         this.tail.prev=this.head;
     }
 
-    private void addFront(DLL node){
-        DLL temp = head.next;
+    private void addFront(Node node){
+        Node temp = head.next;
         head.next=node;
         node.next=temp;
         temp.prev=node;
@@ -43,7 +43,7 @@ class LRUCache {
 
     public int get(int key) {
         if(map.containsKey(key)){
-            DLL node = extractListNode(key);
+            Node node = extractListNode(key);
             addFront(node);
             return node.val;
         }
@@ -52,16 +52,16 @@ class LRUCache {
     
     public void put(int key, int value) {
         if(map.containsKey(key)){
-            DLL node=extractListNode(key);
+            Node node=extractListNode(key);
             node.val=value;
             addFront(node);
         } 
         else{
             if(map.size()==capacity){
-                DLL node = extractListNode(tail.prev.key);
+                Node node = extractListNode(tail.prev.key);
                 map.remove(node.key);
             }
-            DLL node = new DLL(-1,-1);
+            Node node = new Node(-1,-1);
             node.val = value;
             node.key = key;
             addFront(node);
