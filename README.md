@@ -32,6 +32,7 @@
 | [0305-number-of-islands-ii](https://github.com/sushant-09/LeetCode/tree/master/0305-number-of-islands-ii) |
 | [0347-top-k-frequent-elements](https://github.com/sushant-09/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sushant-09/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/sushant-09/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sushant-09/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/sushant-09/LeetCode/tree/master/0525-contiguous-array) |
@@ -350,6 +351,7 @@
 | [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sushant-09/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0173-binary-search-tree-iterator](https://github.com/sushant-09/LeetCode/tree/master/0173-binary-search-tree-iterator) |
+| [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/sushant-09/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sushant-09/LeetCode/tree/master/0503-next-greater-element-ii) |
 ## Binary Search Tree
@@ -360,6 +362,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/sushant-09/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sushant-09/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sushant-09/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sushant-09/LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
@@ -503,6 +506,11 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/sushant-09/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sushant-09/LeetCode/tree/master/0503-next-greater-element-ii) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
