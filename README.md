@@ -16,6 +16,7 @@
 | [0056-merge-intervals](https://github.com/sushant-09/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/sushant-09/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sushant-09/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/sushant-09/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/sushant-09/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sushant-09/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sushant-09/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -349,6 +350,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/sushant-09/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/sushant-09/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0173-binary-search-tree-iterator](https://github.com/sushant-09/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 | [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
@@ -506,6 +508,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/sushant-09/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/sushant-09/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/sushant-09/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sushant-09/LeetCode/tree/master/0503-next-greater-element-ii) |
@@ -513,4 +516,8 @@
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/sushant-09/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
