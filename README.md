@@ -38,6 +38,7 @@
 | [0347-top-k-frequent-elements](https://github.com/sushant-09/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sushant-09/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
+| [0494-target-sum](https://github.com/sushant-09/LeetCode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/sushant-09/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sushant-09/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/sushant-09/LeetCode/tree/master/0525-contiguous-array) |
@@ -97,6 +98,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/sushant-09/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/sushant-09/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sushant-09/LeetCode/tree/master/0213-house-robber-ii) |
+| [0494-target-sum](https://github.com/sushant-09/LeetCode/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/sushant-09/LeetCode/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sushant-09/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Breadth-First Search
@@ -560,4 +562,13 @@
 | [0040-combination-sum-ii](https://github.com/sushant-09/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/sushant-09/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/sushant-09/LeetCode/tree/master/0090-subsets-ii) |
+| [0494-target-sum](https://github.com/sushant-09/LeetCode/tree/master/0494-target-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/sushant-09/LeetCode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/sushant-09/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
