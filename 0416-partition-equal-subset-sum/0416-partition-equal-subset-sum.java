@@ -15,6 +15,7 @@ class Solution {
         for(int i:nums){
             sum+=i;
         }
+        if(sum%2==1) return false;
         int[][] dp = new int[nums.length][sum+1];
         for(int[] row:dp){
             Arrays.fill(row,-1);
