@@ -422,6 +422,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/sushant-09/LeetCode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/sushant-09/LeetCode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/sushant-09/LeetCode/tree/master/0189-rotate-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sushant-09/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Greedy
@@ -449,6 +450,7 @@
 | ------- |
 | [0010-regular-expression-matching](https://github.com/sushant-09/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/sushant-09/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/sushant-09/LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/sushant-09/LeetCode/tree/master/0206-reverse-linked-list) |
 ## Data Stream
 |  |
