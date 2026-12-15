@@ -7,10 +7,8 @@ class Solution {
         if(idx==candidates.length || sum>target){
             return;
         }
-        sum += candidates[idx];
         comb.add(candidates[idx]);
-        recur(candidates,target,sum,idx,comb,combs);
-        sum -= candidates[idx];
+        recur(candidates,target,sum+candidates[idx],idx,comb,combs);
         comb.remove(comb.size()-1);
         recur(candidates,target,sum,idx+1,comb,combs);
     }
