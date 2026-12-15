@@ -46,6 +46,7 @@
 | [0542-01-matrix](https://github.com/sushant-09/LeetCode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/sushant-09/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
+| [0740-delete-and-earn](https://github.com/sushant-09/LeetCode/tree/master/0740-delete-and-earn) |
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0815-bus-routes](https://github.com/sushant-09/LeetCode/tree/master/0815-bus-routes) |
 | [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
@@ -84,6 +85,7 @@
 | [0525-contiguous-array](https://github.com/sushant-09/LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sushant-09/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
+| [0740-delete-and-earn](https://github.com/sushant-09/LeetCode/tree/master/0740-delete-and-earn) |
 | [0815-bus-routes](https://github.com/sushant-09/LeetCode/tree/master/0815-bus-routes) |
 | [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/sushant-09/LeetCode/tree/master/0947-most-stones-removed-with-same-row-or-column) |
@@ -103,6 +105,7 @@
 | [0213-house-robber-ii](https://github.com/sushant-09/LeetCode/tree/master/0213-house-robber-ii) |
 | [0494-target-sum](https://github.com/sushant-09/LeetCode/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/sushant-09/LeetCode/tree/master/0542-01-matrix) |
+| [0740-delete-and-earn](https://github.com/sushant-09/LeetCode/tree/master/0740-delete-and-earn) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sushant-09/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Breadth-First Search
 |  |
