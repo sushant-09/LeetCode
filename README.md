@@ -35,6 +35,7 @@
 | [0213-house-robber-ii](https://github.com/sushant-09/LeetCode/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/sushant-09/LeetCode/tree/master/0217-contains-duplicate) |
 | [0274-h-index](https://github.com/sushant-09/LeetCode/tree/master/0274-h-index) |
+| [0300-longest-increasing-subsequence](https://github.com/sushant-09/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0305-number-of-islands-ii](https://github.com/sushant-09/LeetCode/tree/master/0305-number-of-islands-ii) |
 | [0322-coin-change](https://github.com/sushant-09/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/sushant-09/LeetCode/tree/master/0347-top-k-frequent-elements) |
@@ -105,6 +106,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/sushant-09/LeetCode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/sushant-09/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sushant-09/LeetCode/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/sushant-09/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/sushant-09/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/sushant-09/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/sushant-09/LeetCode/tree/master/0494-target-sum) |
@@ -392,6 +394,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/sushant-09/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 | [0222-count-complete-tree-nodes](https://github.com/sushant-09/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sushant-09/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0300-longest-increasing-subsequence](https://github.com/sushant-09/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sushant-09/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sushant-09/LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -601,4 +604,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/sushant-09/LeetCode/tree/master/0322-coin-change) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/sushant-09/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
