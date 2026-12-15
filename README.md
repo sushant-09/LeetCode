@@ -15,6 +15,7 @@
 | [0055-jump-game](https://github.com/sushant-09/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/sushant-09/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/sushant-09/LeetCode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/sushant-09/LeetCode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sushant-09/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sushant-09/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/sushant-09/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -403,6 +404,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/sushant-09/LeetCode/tree/master/0078-subsets) |
 | [0222-count-complete-tree-nodes](https://github.com/sushant-09/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 ## DP on Trees
 |  |
@@ -547,4 +549,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/sushant-09/LeetCode/tree/master/0146-lru-cache) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/sushant-09/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
