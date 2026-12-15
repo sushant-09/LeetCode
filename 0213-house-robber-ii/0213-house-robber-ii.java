@@ -1,25 +1,20 @@
 class Solution {
-    private int recur(int[] nums, int i,int[] dp, int last){
-        if(i>last){
+    private int recur (int[] nums, int[] dp, int idx, int last){
+        if(idx>last){
             return 0;
         }
-        if(dp[i]!=-1){
-            return dp[i];
+        if(dp[idx]!=-1){
+            return dp[idx];
         }
-        int a = nums[i] + recur(nums,i+2,dp,last);
-        int b = recur(nums,i+1,dp,last);
-        return dp[i]=Math.max(a,b);
+        return dp[idx]=Math.max(recur(nums,dp,idx+1,last),nums[idx]+recur(nums,dp,idx+2,last));
     }
     public int rob(int[] nums) {
-        if(nums.length==1) return nums[0];
         int n=nums.length;
-        int dp[]=new int[n];
+        int[] dp = new int[n];
         Arrays.fill(dp,-1);
-        recur(nums,0,dp,n-2);
-        int a =dp[0];
+        int robFirst = nums[0] + recur(nums,dp,2,n-2);
         Arrays.fill(dp,-1);
-        recur(nums,1,dp,n-1);
-        int b=dp[1];
-        return Math.max(a,b);
+        int leaveFirst = recur(nums,dp,1,n-1);
+        return Math.max(robFirst,leaveFirst);
     }
 }
