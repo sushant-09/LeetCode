@@ -48,6 +48,7 @@
 | [0322-coin-change](https://github.com/sushant-09/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/sushant-09/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sushant-09/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0380-insert-delete-getrandom-o1](https://github.com/sushant-09/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0416-partition-equal-subset-sum](https://github.com/sushant-09/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 | [0494-target-sum](https://github.com/sushant-09/LeetCode/tree/master/0494-target-sum) |
@@ -93,6 +94,7 @@
 | [0305-number-of-islands-ii](https://github.com/sushant-09/LeetCode/tree/master/0305-number-of-islands-ii) |
 | [0347-top-k-frequent-elements](https://github.com/sushant-09/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sushant-09/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0380-insert-delete-getrandom-o1](https://github.com/sushant-09/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sushant-09/LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sushant-09/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/sushant-09/LeetCode/tree/master/0496-next-greater-element-i) |
@@ -465,6 +467,7 @@
 | [0146-lru-cache](https://github.com/sushant-09/LeetCode/tree/master/0146-lru-cache) |
 | [0173-binary-search-tree-iterator](https://github.com/sushant-09/LeetCode/tree/master/0173-binary-search-tree-iterator) |
 | [0295-find-median-from-data-stream](https://github.com/sushant-09/LeetCode/tree/master/0295-find-median-from-data-stream) |
+| [0380-insert-delete-getrandom-o1](https://github.com/sushant-09/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sushant-09/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Iterator
 |  |
@@ -499,6 +502,7 @@
 | [0050-powx-n](https://github.com/sushant-09/LeetCode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/sushant-09/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/sushant-09/LeetCode/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/sushant-09/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sushant-09/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Greedy
 |  |
@@ -662,4 +666,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/sushant-09/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/sushant-09/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
