@@ -16,11 +16,9 @@ class Solution {
             char curr = pq.poll();
             freq[curr-'a']--;
             res.append(curr);
-
             if(prev!='#' && freq[prev-'a']>0){
                 pq.offer(prev);
             }
-
             prev=curr;
         }
         return res.length()==s.length()? res.toString():"";
