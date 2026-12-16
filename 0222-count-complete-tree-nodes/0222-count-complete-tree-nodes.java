@@ -15,14 +15,14 @@
  */
 class Solution {
     private int leftHeight(TreeNode root){
-        if(root == null) return 0;
-        return 1 + leftHeight(root.left);
+        if(root==null) return 0;
+        return 1+leftHeight(root.left);
     }
     public int countNodes(TreeNode root) {
-        if(root == null) return 0;
-        int l = leftHeight(root.left);
-        int r = leftHeight(root.right);
-        if(l==r){   //left subtree is perfect
+        if(root==null) return 0;
+        int l=leftHeight(root.left);
+        int r=leftHeight(root.right);
+        if(l==r){
             return (1<<l) + countNodes(root.right);
         }
         else{
