@@ -14,12 +14,13 @@
  * }
  */
 class Solution {
-    private boolean dfs(TreeNode root, long minval, long maxval){
-        if(root == null) return true;
-        if(root.val <= minval || root.val >=maxval) return false;
-        return dfs(root.left,minval,root.val) && dfs(root.right,root.val,maxval);
+    private boolean validate(TreeNode root, long minval, long maxval){
+        if(root==null) return true;
+        if(root.val<=minval || root.val>=maxval) return false;
+        return validate(root.left,minval,root.val) && validate(root.right,root.val,maxval);
     }
     public boolean isValidBST(TreeNode root) {
-        return dfs(root,Long.MIN_VALUE,Long.MAX_VALUE);
+        long minval = Long.MIN_VALUE, maxval=Long.MAX_VALUE;
+        return validate(root,minval,maxval);
     }
 }
