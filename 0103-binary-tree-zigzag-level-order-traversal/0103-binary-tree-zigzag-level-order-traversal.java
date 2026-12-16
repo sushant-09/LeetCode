@@ -16,9 +16,9 @@
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
         Queue<TreeNode> q = new ArrayDeque<>();
-        if(root != null) q.offer(root);
-        boolean reverse = false;
         List<List<Integer>> res = new ArrayList<>();
+        if(root!=null) q.offer(root);
+        int idx=0;
         while(!q.isEmpty()){
             int s=q.size();
             List<Integer> level = new ArrayList<>();
@@ -28,10 +28,10 @@ class Solution {
                 if(node.left != null) q.offer(node.left);
                 if(node.right != null) q.offer(node.right);
             }
-            if(reverse){
+            if(idx%2==1){
                 Collections.reverse(level);
             }
-            reverse = !reverse;
+            idx++;
             res.add(level);
         }
         return res;
