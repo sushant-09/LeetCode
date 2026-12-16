@@ -7,7 +7,6 @@ class Solution {
             } else{
                 days++;
                 remaining=capacity-i;
-                continue;
             }
         }
         return days<=d;
