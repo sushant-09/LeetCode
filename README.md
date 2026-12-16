@@ -59,6 +59,7 @@
 | [0740-delete-and-earn](https://github.com/sushant-09/LeetCode/tree/master/0740-delete-and-earn) |
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0815-bus-routes](https://github.com/sushant-09/LeetCode/tree/master/0815-bus-routes) |
+| [0875-koko-eating-bananas](https://github.com/sushant-09/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0924-minimize-malware-spread](https://github.com/sushant-09/LeetCode/tree/master/0924-minimize-malware-spread) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sushant-09/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/sushant-09/LeetCode/tree/master/0994-rotting-oranges) |
@@ -430,6 +431,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sushant-09/LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0704-binary-search](https://github.com/sushant-09/LeetCode/tree/master/0704-binary-search) |
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
+| [0875-koko-eating-bananas](https://github.com/sushant-09/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/sushant-09/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
