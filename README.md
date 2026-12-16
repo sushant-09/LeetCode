@@ -51,6 +51,7 @@
 | [0542-01-matrix](https://github.com/sushant-09/LeetCode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/sushant-09/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0694-number-of-distinct-islands](https://github.com/sushant-09/LeetCode/tree/master/0694-number-of-distinct-islands) |
+| [0704-binary-search](https://github.com/sushant-09/LeetCode/tree/master/0704-binary-search) |
 | [0740-delete-and-earn](https://github.com/sushant-09/LeetCode/tree/master/0740-delete-and-earn) |
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0815-bus-routes](https://github.com/sushant-09/LeetCode/tree/master/0815-bus-routes) |
@@ -419,6 +420,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/sushant-09/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0456-132-pattern](https://github.com/sushant-09/LeetCode/tree/master/0456-132-pattern) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sushant-09/LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0704-binary-search](https://github.com/sushant-09/LeetCode/tree/master/0704-binary-search) |
 | [0778-swim-in-rising-water](https://github.com/sushant-09/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [1102-path-with-maximum-minimum-value](https://github.com/sushant-09/LeetCode/tree/master/1102-path-with-maximum-minimum-value) |
 | [1631-path-with-minimum-effort](https://github.com/sushant-09/LeetCode/tree/master/1631-path-with-minimum-effort) |
