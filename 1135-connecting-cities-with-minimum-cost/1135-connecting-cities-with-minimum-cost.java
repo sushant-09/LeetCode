@@ -1,50 +1,45 @@
 class Solution {
     class DSU{
-
         private int[] parent;
         private int[] size;
-
         DSU(int n){
             parent = new int[n];
+            size=new int[n];
             for(int i=0; i<n; i++){
                 parent[i]=i;
+                size[i]=1;
             }
-            size = new int[n];
-            Arrays.fill(size,1);
         }
-        
-        public int find(int node){
-            if(parent[node]==node){
-                return node;
+        public int find(int a){
+            if(parent[a]==a){
+                return a;
             }
-            return parent[node] = find(parent[node]);
+            return parent[a]=find(parent[a]);
         }
-
-        public boolean union(int u, int v){
-            int pu=find(u), pv=find(v);
-            if(pu==pv){
+        public boolean union(int a, int b){
+            int pa=find(a), pb=find(b);
+            if(pa==pb){
                 return false;
             }
-            if(size[pu]>size[pv]){
-                parent[pv]=parent[pu];
-                size[pu] += size[pv];
+            if(size[pa]>size[pb]){
+                parent[pb]=pa;
+                size[pa]+=size[pb];
             }
             else{
-                parent[pu]=parent[pv];
-                size[pv] += size[pu];
+                parent[pa]=pb;
+                size[pb]+=size[pa];
             }
             return true;
         }
-
     }
     public int minimumCost(int n, int[][] connections) {
         Arrays.sort(connections,(a,b)->Integer.compare(a[2],b[2]));
         int cost=0, count=0;
         DSU dsu = new DSU(n+1);
-        for(int[] connection : connections){
-            int u=connection[0], v=connection[1], wt=connection[2];
+        for(int[] conn:connections){
+            int u=conn[0], v=conn[1], wt=conn[2];
             if(dsu.union(u,v)){
-                cost += wt;
+                cost+=wt;
                 count++;
             }
         }
